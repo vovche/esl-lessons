@@ -2574,7 +2574,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887018",
           "title": "6en315 Visiting a capital",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887018",
           "verified": true,
           "question_points": [
@@ -2604,7 +2604,11 @@
             "target_title": "6en315 Visiting a capital",
             "mapping_method": "supplement_unit",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87059784",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87059784",
+          "student_url": "https://naurok.ua/test/join?gamecode=4313580",
+          "code": "4313580"
         }
       ]
     },
@@ -2677,7 +2681,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887030",
           "title": "6en11 Learn and create",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887030",
           "verified": true,
           "question_points": [
@@ -2707,7 +2711,11 @@
             "target_title": "6en11 Learn and create",
             "mapping_method": "supplement_section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060104",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060104",
+          "student_url": "https://naurok.ua/test/join?gamecode=7393572",
+          "code": "7393572"
         }
       ]
     },
@@ -2719,7 +2727,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887036",
           "title": "6en116 Talk together",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887036",
           "verified": true,
           "question_points": [
@@ -2749,7 +2757,11 @@
             "target_title": "6en116 Talk together",
             "mapping_method": "supplement_section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060182",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060182",
+          "student_url": "https://naurok.ua/test/join?gamecode=3363488",
+          "code": "3363488"
         }
       ]
     },
@@ -3006,7 +3018,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887067",
           "title": "6en68 Round-up 5",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887067",
           "verified": true,
           "question_points": [
@@ -3036,7 +3048,11 @@
             "target_title": "6en68 Round-up 5",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060246",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060246",
+          "student_url": "https://naurok.ua/test/join?gamecode=1420505",
+          "code": "1420505"
         }
       ]
     },
@@ -3048,7 +3064,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887076",
           "title": "6en77 Round-up 6",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887076",
           "verified": true,
           "question_points": [
@@ -3078,7 +3094,11 @@
             "target_title": "6en77 Round-up 6",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060290",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060290",
+          "student_url": "https://naurok.ua/test/join?gamecode=4742819",
+          "code": "4742819"
         }
       ]
     },
@@ -3090,7 +3110,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887083",
           "title": "6en89 Round-up 7",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887083",
           "verified": true,
           "question_points": [
@@ -3120,7 +3140,11 @@
             "target_title": "6en89 Round-up 7",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060342",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060342",
+          "student_url": "https://naurok.ua/test/join?gamecode=6997868",
+          "code": "6997868"
         }
       ]
     },
@@ -3132,7 +3156,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887089",
           "title": "6en97 Round-up 8",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887089",
           "verified": true,
           "question_points": [
@@ -3162,7 +3186,11 @@
             "target_title": "6en97 Round-up 8",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061202",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061202",
+          "student_url": "https://naurok.ua/test/join?gamecode=4019031",
+          "code": "4019031"
         }
       ]
     },
@@ -3304,7 +3332,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887109",
           "title": "6en76 Where did it all go wrong?",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887109",
           "verified": true,
           "question_points": [
@@ -3334,7 +3362,11 @@
             "target_title": "6en76 Where did it all go wrong?",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061049",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061049",
+          "student_url": "https://naurok.ua/test/join?gamecode=1379550",
+          "code": "1379550"
         }
       ]
     },
@@ -3346,7 +3378,7 @@
           "builder_url": "https://naurok.com.ua/test/builder/3887114",
           "title": "6en96 Superstar",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "test_url": "https://naurok.com.ua/test-beta/test/3887114",
           "verified": true,
           "question_points": [
@@ -3376,7 +3408,11 @@
             "target_title": "6en96 Superstar",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061177",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061177",
+          "student_url": "https://naurok.ua/test/join?gamecode=1903069",
+          "code": "1903069"
         }
       ]
     }

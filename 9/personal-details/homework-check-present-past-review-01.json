@@ -66,8 +66,12 @@
     "naurok": {
       "test_id": "3887172",
       "test_url": "https://naurok.com.ua/test/9-klas-six-tenses-one-story-teperishni-y-minuli-chasi-3887172.html",
-      "status": "published_pending_homework_daily_limit",
+      "status": "homework_created",
       "verified": true,
+      "homework_id": "87060847",
+      "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060847",
+      "student_url": "https://naurok.ua/test/join?gamecode=9897858",
+      "code": "9897858",
       "deadline": "2027-01-03T23:00",
       "semester": 1,
       "points": 10,

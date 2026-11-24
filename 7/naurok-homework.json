@@ -1283,7 +1283,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3886921",
           "title": "7en211 Chores: Review",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -1312,7 +1312,11 @@
             "target_title": "7en211 Chores: Review",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061415",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061415",
+          "student_url": "https://naurok.ua/test/join?gamecode=1621112",
+          "code": "1621112"
         }
       ]
     },
@@ -1324,7 +1328,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3886927",
           "title": "7en23 Chores: Reading",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -1353,7 +1357,11 @@
             "target_title": "7en23 Chores: Reading",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061432",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061432",
+          "student_url": "https://naurok.ua/test/join?gamecode=8199833",
+          "code": "8199833"
         }
       ]
     },
@@ -1365,7 +1373,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3886937",
           "title": "7en213 Chores: Self-check",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -1394,7 +1402,11 @@
             "target_title": "7en213 Chores: Self-check",
             "mapping_method": "section",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061483",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061483",
+          "student_url": "https://naurok.ua/test/join?gamecode=9714436",
+          "code": "9714436"
         }
       ]
     },
@@ -2110,7 +2122,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3887027",
           "title": "7en317 Traditions: Blog",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2139,7 +2151,11 @@
             "target_title": "7en317 Traditions: Blog",
             "mapping_method": "section",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060495",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060495",
+          "student_url": "https://naurok.ua/test/join?gamecode=5331222",
+          "code": "5331222"
         }
       ]
     },
@@ -2233,7 +2249,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3887044",
           "title": "7en317 Traditions: Intro",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2262,7 +2278,11 @@
             "target_title": "7en317 Traditions: Intro",
             "mapping_method": "unit_lead_in",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060540",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060540",
+          "student_url": "https://naurok.ua/test/join?gamecode=6554058",
+          "code": "6554058"
         }
       ]
     },
@@ -2725,7 +2745,7 @@
           "test_url": "https://naurok.com.ua/test-beta/test/3887122",
           "title": "7en117 Wordlist Unit 1",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2754,14 +2774,18 @@
             "target_title": "7en117 Wordlist Unit 1",
             "mapping_method": "unit_reference",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87061336",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061336",
+          "student_url": "https://naurok.ua/test/join?gamecode=6724850",
+          "code": "6724850"
         },
         {
           "test_id": "3887129",
           "test_url": "https://naurok.com.ua/test-beta/test/3887129",
           "title": "7en31 Wordlist Unit 2",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2790,7 +2814,11 @@
             "target_title": "7en31 Wordlist Unit 2",
             "mapping_method": "unit_reference",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060789",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060789",
+          "student_url": "https://naurok.ua/test/join?gamecode=5827331",
+          "code": "5827331"
         },
         {
           "test_id": "3887134",

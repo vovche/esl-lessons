@@ -13,7 +13,8 @@
 
 Дедлайн: 2027-06-01T23:00, Europe/Kyiv.
 
-[naurok: тест](https://naurok.com.ua/test-beta/test/3886947). Стан: `published_pending_homework_daily_limit`.
+[naurok: тест](https://naurok.com.ua/test-beta/test/3886947). Стан: `homework_created`.
+[naurok: домашнє завдання](https://naurok.ua/test/join?gamecode=3758466).
 [kahoot: домашнє завдання](https://kahoot.it/challenge/008661132).
 ## 1. 1 бал
 

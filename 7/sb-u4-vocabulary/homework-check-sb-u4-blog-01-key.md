@@ -13,7 +13,8 @@
 
 Дедлайн: 2027-01-03T23:00, Europe/Kyiv.
 
-[naurok: тест](https://naurok.com.ua/test-beta/test/3887027). Стан: `published_pending_homework_daily_limit`.
+[naurok: тест](https://naurok.com.ua/test-beta/test/3887027). Стан: `homework_created`.
+[naurok: домашнє завдання](https://naurok.ua/test/join?gamecode=5331222).
 [kahoot: тест](https://create.kahoot.it/details/7-049-traditions-grammar/20756b11-7967-4958-86e3-8f4bf07e0794). Стан: `homework_created`.
 [kahoot: домашнє завдання](https://kahoot.it/challenge/0038058023).
 ## 1. 1 бал

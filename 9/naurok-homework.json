@@ -1891,7 +1891,7 @@
           "test_id": "3887106",
           "title": "9en315 Media: Blog",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -1919,7 +1919,11 @@
             "target_title": "9en315 Media: Blog",
             "mapping_method": "section",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060588",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060588",
+          "student_url": "https://naurok.ua/test/join?gamecode=8594296",
+          "code": "8594296"
         }
       ]
     },
@@ -2008,7 +2012,7 @@
           "test_id": "3887121",
           "title": "9en315 Media: Intro",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2036,7 +2040,11 @@
             "target_title": "9en315 Media: Intro",
             "mapping_method": "unit_lead_in",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060722",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060722",
+          "student_url": "https://naurok.ua/test/join?gamecode=9721377",
+          "code": "9721377"
         }
       ]
     },
@@ -2437,7 +2445,7 @@
           "test_id": "3887172",
           "title": "9en36 Six tenses, one story — теперішні й минулі часи",
           "points": 10,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "verified": true,
           "question_points": [
             1,
@@ -2465,7 +2473,11 @@
             "target_title": "9en36 Six tenses, one story — теперішні й минулі часи",
             "mapping_method": "supplement_section",
             "status": "pending_external_rename"
-          }
+          },
+          "homework_id": "87060847",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060847",
+          "student_url": "https://naurok.ua/test/join?gamecode=9897858",
+          "code": "9897858"
         }
       ]
     },

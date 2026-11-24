@@ -987,7 +987,7 @@
           "semester": 2,
           "deadline": "2027-06-01T23:00",
           "plan_index": 19,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "question_count": 6,
           "verified": true,
           "test_url": "https://naurok.com.ua/test-beta/test/3886947",
@@ -1006,7 +1006,11 @@
             "target_title": "6en64 Wordlist Unit 5",
             "mapping_method": "unit_reference",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87060940",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87060940",
+          "student_url": "https://naurok.ua/test/join?gamecode=3758466",
+          "code": "3758466"
         },
         {
           "test_id": "3886951",
@@ -1024,7 +1028,7 @@
           "semester": 2,
           "deadline": "2027-06-01T23:00",
           "plan_index": 20,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "question_count": 6,
           "verified": true,
           "test_url": "https://naurok.com.ua/test-beta/test/3886951",
@@ -1043,7 +1047,11 @@
             "target_title": "6en75 Wordlist Unit 6",
             "mapping_method": "unit_reference",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061016",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061016",
+          "student_url": "https://naurok.ua/test/join?gamecode=8395089",
+          "code": "8395089"
         },
         {
           "test_id": "3886954",
@@ -1061,7 +1069,7 @@
           "semester": 2,
           "deadline": "2027-06-01T23:00",
           "plan_index": 21,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "question_count": 6,
           "verified": true,
           "test_url": "https://naurok.com.ua/test-beta/test/3886954",
@@ -1080,7 +1088,11 @@
             "target_title": "6en85 Wordlist Unit 7",
             "mapping_method": "unit_reference",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061080",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061080",
+          "student_url": "https://naurok.ua/test/join?gamecode=4883013",
+          "code": "4883013"
         },
         {
           "test_id": "3886957",
@@ -1098,7 +1110,7 @@
           "semester": 2,
           "deadline": "2027-06-01T23:00",
           "plan_index": 22,
-          "status": "published_pending_homework_daily_limit",
+          "status": "homework_created",
           "question_count": 6,
           "verified": true,
           "test_url": "https://naurok.com.ua/test-beta/test/3886957",
@@ -1117,7 +1129,11 @@
             "target_title": "6en95 Wordlist Unit 8",
             "mapping_method": "unit_reference",
             "status": "verified_both_platforms"
-          }
+          },
+          "homework_id": "87061108",
+          "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061108",
+          "student_url": "https://naurok.ua/test/join?gamecode=6408461",
+          "code": "6408461"
         }
       ]
     }

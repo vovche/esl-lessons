@@ -165,8 +165,12 @@
     "naurok": {
       "test_id": "3886927",
       "test_url": "https://naurok.com.ua/test-beta/test/3886927",
-      "status": "published_pending_homework_daily_limit",
+      "status": "homework_created",
       "verified": true,
+      "homework_id": "87061432",
+      "teacher_homework_url": "https://naurok.com.ua/test-beta/homework/87061432",
+      "student_url": "https://naurok.ua/test/join?gamecode=8199833",
+      "code": "8199833",
       "deadline": "2027-01-03T23:00",
       "semester": 1,
       "points": 10,

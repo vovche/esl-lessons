@@ -14,7 +14,8 @@
 Дедлайн: 2027-01-03T23:00, Europe/Kyiv.
 
 [kahoot: домашнє завдання](https://kahoot.it/challenge/0096581075).
-[naurok: тест](https://naurok.com.ua/test-beta/test/3886927). Стан: `published_pending_homework_daily_limit`.
+[naurok: тест](https://naurok.com.ua/test-beta/test/3886927). Стан: `homework_created`.
+[naurok: домашнє завдання](https://naurok.ua/test/join?gamecode=8199833).
 ## 1. 1 бал
 
 Обери значення слова sweep the floor.
